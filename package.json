@@ -12,7 +12,7 @@
   "license": "ISC",
   "dependencies": {
     "@octokit/rest": "^20.1.2",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "express": "^4.22.3"
   },
   "devDependencies": {
